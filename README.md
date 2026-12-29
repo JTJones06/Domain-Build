@@ -4,7 +4,14 @@ This project involved creating an environment with 5 Windows Servers, a Client, 
 # Table of Contents
 * Network Diagram
 * Machine Information
-* Aleen Configuration
-* 
+* Aleen Configuration (settings, domain, users, and policies)
+* Serolonis Configuration
+* PolisMassa Configuration
+* Trandosha Configuration
+* Dathomir Configuration
+* Wayland Configuration
 
-<img width="975" height="540" alt="image" src="https://github.com/user-attachments/assets/53a0b7de-f14a-451e-9398-fc963e63944e" />
+# Network Diagram
+Below is a diagram that I created of my environment
+
+ 
