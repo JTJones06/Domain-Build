@@ -14,4 +14,5 @@ This project involved creating an environment with 5 Windows Servers, a Client, 
 # Network Diagram
 Below is a diagram that I created of my environment
 
- 
+ <img width="9356" height="12241" alt="image" src="https://github.com/user-attachments/assets/452df4d9-85b8-427f-b13c-c53bef84a3db" />
+
