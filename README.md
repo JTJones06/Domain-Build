@@ -32,6 +32,7 @@ Aleen is the Domain Controller, Serolonis is the DHCP server and the backup Doma
 # Aleen Configuration 
 Aleen was the server with the most work as it was the Domain Controller. Below is a screenshot that shows the Server's name, IP, roles installed, and Domain name.
 <img width="975" height="530" alt="image" src="https://github.com/user-attachments/assets/db88cba0-f4ba-41a5-8520-10bbe7c72d65" />
+
 ### Users, Groups, and the Organizational Units
 
 dkdlk
