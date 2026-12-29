@@ -7,3 +7,4 @@ This project involved creating an environment with 5 Windows Servers, a Client, 
 * Aleen Configuration
 * 
 
+<img width="975" height="540" alt="image" src="https://github.com/user-attachments/assets/53a0b7de-f14a-451e-9398-fc963e63944e" />
