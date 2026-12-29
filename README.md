@@ -25,3 +25,13 @@ Below is a diagram that I created of my environment
 | Dathomir  | DHCP FRSM (File Server Resource Manager)  | 192.168.35.7  | 255.255.255.0 | 192.168.35.1 | 
 | Wayland  | IIS  | 192.168.35.9  | 255.255.255.0  | 192.168.35.1 | 
 | PolisMassa | Client  | DHCP  | 255.255.255.0  | 192.168.35.1 | 
+
+Aleen is the Domain Controller, Serolonis is the DHCP server and the backup Domain Controller if Aleen goes down, Trandosha is a backup DNS but mainly FRSM server, Dathomir fills the role of backup DHCP and FRSM, and Wayland is the IIS server. PolisMassa is the client, but that's self explanatory.
+
+
+# Aleen Configuration 
+Aleen was the server with the most work as it was the Domain Controller. Below is a screenshot that shows the Server's name, IP, roles installed, and Domain name.
+<img width="975" height="530" alt="image" src="https://github.com/user-attachments/assets/db88cba0-f4ba-41a5-8520-10bbe7c72d65" />
+## Users, Groups, and the Organizational Units
+
+dkdlk
