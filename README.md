@@ -19,5 +19,9 @@ Below is a diagram that I created of my environment
 # Machine Information
 | Machine Name  | Roles | IP Address | Subnet | DNS Address
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Content Cell  | Content Cell  | Content Cell  | Content Cell | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell | 
+| Aleen  | AD DS, DNS  | 192.168.35.1  | 255.255.255.0 | 192.168.35.1  |
+| Serolonis  | AD DS, DHCP | 192.168.35.3  | 255.255.255.0  | 192.168.35.1 | 
+| Trandosha  | DNS, FRSM (File Server Resource Manager)  | 192.168.35.5  | 255.255.255.0 | 192.168.35.1 | 
+| Dathomir  | DHCP FRSM (File Server Resource Manager)  | 192.168.35.7  | 255.255.255.0 | 192.168.35.1 | 
+| Wayland  | IIS  | 192.168.35.9  | 255.255.255.0  | 192.168.35.1 | 
+| PolisMassa | Client  | DHCP  | 255.255.255.0  | 192.168.35.1 | 
